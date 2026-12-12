@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101e35">
+  <title>Sabir Electronics | Home Appliances & Electricals</title>
+  <meta name="description" content="Shop refrigerators, washing machines, air conditioners, TVs, fans, lights and home electrical appliances at Sabir Electronics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">SABIR ELECTRONICS <span>•</span> Appliances for a smarter, more comfortable home</div>
+  <header class="header">
+    <a class="brand" href="#home">
+      <span class="brand-icon">S<span>•</span></span>
+      <span><b>SABIR</b><small>ELECTRONICS</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a><a href="#shop">Shop appliances</a><a href="#categories">Categories</a><a href="#about">Why us</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <button class="cart-button" id="openCart">🛒 <span>Cart</span> <b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="kicker"><i></i> HOME APPLIANCES • LIGHTING • ELECTRICALS</span>
+        <h1>Make your home<br>work <em>better.</em></h1>
+        <p>From everyday essentials to modern home appliances, find the right products for every corner of your home.</p>
+        <div class="hero-buttons"><a class="btn primary" href="#shop">Explore products <span>↗</span></a><a class="hero-link" href="#categories">Browse categories ↓</a></div>
+        <div class="hero-note"><span>✓</span> Easy shopping · Helpful service · WhatsApp ordering</div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-frame"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=90" alt="Beautiful modern home interior"></div>
+        <div class="photo-label"><span>⌂</span><div><b>Comfort starts at home</b><small>Find practical everyday essentials</small></div></div>
+        <div class="round-stamp">SABIR<br><b>HOME</b><br>ELECTRICS</div>
+      </div>
+      <div class="hero-footer"><span>01 / HOME ESSENTIALS</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="trust">
+      <div><span>⌂</span><p><b>For every room</b><small>Home and kitchen essentials</small></p></div>
+      <div><span>✧</span><p><b>Everyday electricals</b><small>Useful products for daily life</small></p></div>
+      <div><span>☏</span><p><b>WhatsApp ordering</b><small>Send your list directly to us</small></p></div>
+      <div><span>♡</span><p><b>Helpful support</b><small>Ask us before you order</small></p></div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-head">
+        <div><span class="section-kicker">SHOP BY CATEGORY</span><h2>Everything your home <em>needs.</em></h2><p>Explore useful appliances and electrical essentials in one place.</p></div>
+      </div>
+      <div class="category-grid">
+        <button class="category-card" data-jump="cooling"><img src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=700&q=85" alt="Refrigerator"><span><b>Cooling</b><small>Fridges, ACs & coolers</small></span><i>↗</i></button>
+        <button class="category-card" data-jump="laundry"><img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=700&q=85" alt="Washing machine"><span><b>Laundry</b><small>Washing machines & irons</small></span><i>↗</i></button>
+        <button class="category-card" data-jump="lighting"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=85" alt="Pendant lighting"><span><b>Lighting</b><small>LED bulbs, lights & fixtures</small></span><i>↗</i></button>
+        <button class="category-card" data-jump="kitchen"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=700&q=85" alt="Modern kitchen"><span><b>Kitchen appliances</b><small>Mixers, microwaves & more</small></span><i>↗</i></button>
+        <button class="category-card" data-jump="fans"><img src="https://images.unsplash.com/photo-1618941716939-553df3c6c278?auto=format&fit=crop&w=700&q=85" alt="Ceiling fan"><span><b>Fans & ventilation</b><small>Ceiling and table fans</small></span><i>↗</i></button>
+        <button class="category-card" data-jump="electrical"><img src="https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=700&q=85" alt="Electrical switches"><span><b>Electricals</b><small>Switches, wires & accessories</small></span><i>↗</i></button>
+      </div>
+    </section>
+
+    <section class="shop-section section" id="shop">
+      <div class="section-head shop-head">
+        <div><span class="section-kicker">THE SABIR COLLECTION</span><h2>Find what you <em>need.</em></h2><p>Browse our sample collection of home appliances and electrical goods.</p></div>
+        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search fridge, fan, lights..."><kbd>/</kbd></label>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All products</button>
+        <button class="filter" data-filter="cooling">Cooling</button>
+        <button class="filter" data-filter="laundry">Laundry</button>
+        <button class="filter" data-filter="television">TV & entertainment</button>
+        <button class="filter" data-filter="fans">Fans</button>
+        <button class="filter" data-filter="lighting">Lighting</button>
+        <button class="filter" data-filter="kitchen">Kitchen</button>
+        <button class="filter" data-filter="electrical">Electricals</button>
+      </div>
+      <div class="products" id="products"></div>
+      <div class="empty" id="empty" hidden><span>⌕</span><h3>No products found</h3><p>Try another product name or category.</p></div>
+      <p class="demo-note">Product names, prices and availability shown here are sample information. Please confirm actual stock and final prices with the shop.</p>
+    </section>
+
+    <section class="feature-banner" id="about">
+      <div class="feature-copy"><span class="section-kicker light-kicker">A BETTER HOME, ONE DETAIL AT A TIME</span><h2>Everyday comfort.<br><em>Thoughtful choices.</em></h2><p>Whether you're setting up a new home or replacing an everyday essential, Sabir Electronics makes it easier to explore what you need.</p><a class="btn white-btn" href="#shop">Shop home essentials <span>↗</span></a></div>
+      <div class="feature-image"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=90" alt="Comfortable modern living room"></div>
+      <span class="feature-watermark">S / E</span>
+    </section>
+
+    <section class="section service-section">
+      <div class="section-head centered"><div><span class="section-kicker">THE SABIR EXPERIENCE</span><h2>Shopping made <em>simple.</em></h2><p>Choose your products, review your cart and send your enquiry or order on WhatsApp.</p></div></div>
+      <div class="service-grid">
+        <article><span>01</span><div class="service-icon">⌕</div><h3>Explore products</h3><p>Browse appliances, lighting and electrical essentials by category.</p></article>
+        <article><span>02</span><div class="service-icon">🛒</div><h3>Build your cart</h3><p>Add items and adjust quantities before sending your order.</p></article>
+        <article><span>03</span><div class="service-icon">☏</div><h3>Send on WhatsApp</h3><p>Share your selected products directly with Sabir Electronics.</p></article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact"><div><span class="section-kicker">WE'RE HERE TO HELP</span><h2>Looking for something specific?</h2><p>Ask about a product, its availability or the right option for your home.</p></div><a class="btn primary" id="contactWhatsApp" href="#">Chat on WhatsApp <span>↗</span></a></section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-icon">S<span>•</span></span><span><b>SABIR</b><small>ELECTRONICS</small></span></a><p>Home appliances · Lighting · Electricals</p><div class="footer-links"><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#contact">Contact</a></div><small class="copyright">© <span id="year"></span> Sabir Electronics. All rights reserved.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head"><div><span class="section-kicker">YOUR SELECTION</span><h2>Your cart <small id="drawerCount">(0)</small></h2></div><button id="closeCart" class="close">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="cart-empty"><span>🛒</span><h3>Your cart is empty</h3><p>Add a few things for your home.</p></div></div>
+    <div class="drawer-foot"><div class="total"><span>Estimated total</span><b id="cartTotal">₹0</b></div><p>Final price, stock and delivery details will be confirmed by the shop.</p><button class="btn primary checkout" id="checkout">Send order on WhatsApp <span>↗</span></button><button class="continue" id="continue">Continue shopping</button></div>
+  </aside>
+  <div class="toast" id="toast"></div>
+  <a class="whatsapp" id="floatingWhatsApp" href="#" aria-label="WhatsApp Sabir Electronics"><span>☏</span><b>WhatsApp us</b></a>
+  <script src="script.js"></script>
+</body>
+</html>
